@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Better Book Reader",
+  "version": "1.0",
+  "description": "Improves readability of Automate the Boring Stuff book",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": [
+    "https://automatetheboringstuff.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://automatetheboringstuff.com/*"],
+      "css": ["content.css"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Toggle Reading Mode"
+  }
+}
