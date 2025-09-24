@@ -1,6 +1,7 @@
 /* Reading Mode Styles */
 body.reading-mode {
 	background: #f9f7f4 !important;
+	line-height: 1.4 !important;
 }
 
 body.reading-mode section {
@@ -100,17 +101,22 @@ body.reading-mode .footer-extra {
 	display: none !important;
 }
 
+#otherbooks {
+	display: none !important;
+}
+
 /* Dark mode support */
 body.reading-mode.dark-mode {
 	background: #1a1a1a !important;
 }
 
-body.reading-mode.dark-mode .container {
+body.reading-mode.dark-mode section {
 	background: #2a2a2a !important;
 	box-shadow: none !important;
 }
 
-body.reading-mode.dark-mode .main,
+body.reading-mode.dark-mode,
+body.reading-mode.dark-mode section,
 body.reading-mode.dark-mode p,
 body.reading-mode.dark-mode li {
 	color: #e0e0e0 !important;
